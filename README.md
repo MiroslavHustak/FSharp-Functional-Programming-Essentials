@@ -1,2 +1,89 @@
-# FSharp-Functional-Programming-Essentials
+# FSharp Functional Programming Essentials
+
 A pragmatic learning roadmap for functional programming in F#.
+
+## What functional programming is really about
+
+Remember — functional programming is not so much about language features such as monads, applicatives or ROP (which are often just syntactic sugar) as it is about:
+
+1. Immutability
+2. Dependencies flowing in a single direction (it is called “single-direction dependency” in F# and it is enforced in this language)
+3. Separating pure and impure code
+4. Returning values of the same type from all branches
+5. No nulls
+6. Using ADTs for error handling
+7. Functions everywhere
+8. Higher-order functions and partial application
+9. Pattern matching
+
+So happy learning! 😊
+
+### A few practical tips for beginners
+
+- Start with a single source file and a single module rather than splitting your code into multiple files and modules. Don't worry — the time will come when you naturally and intuitively start dividing your code into logical parts.
+
+- Allow yourself a little copy-and-paste programming, and don't try to optimise your code prematurely. Two almost identical blocks of code? Let them be until you have mastered the essentials. In time, you will discover how to organise your code idiomatically in F# — very likely in a way quite different from what you are used to in OOP languages.
+
+- Allow yourself to write fairly long functions until you learn how to break them down in an idiomatic F# way.
+
+- Allow yourself to write imperfect and unnecessarily long code while learning. Don't worry — in time, things will get better. The ability to write concise, elegant, and idiomatic F# code will come with experience.
+
+These are temporary learning strategies, not recommendations for writing production code. Resist the temptation to apply your familiar OOP patterns or features to F#. Give yourself time to develop a functional way of thinking.
+
+
+## F# basics – introduction
+
+- `let` bindings, immutable values, native F# types, immutability everywhere
+- Type inference
+- Single-direction dependency
+- Tuples
+- Functions
+- Function signatures
+- Product types, sum types (ADTs) → records, discriminated unions, SCDUs
+- Pattern matching
+- Immutable collections (`Map`, `Set`, `List`, `Seq`) and collection functions (`map`, `iter`, `fold`, `scan`, `collect`, `filter`, `reduce`, `zip`, `unzip`, ...)
+
+## F# basics – continued
+
+- Purity versus impurity
+- Higher-order functions
+- Partial application, currying
+- Partially-applied / parameterless / recursive functions
+- `Result` type, `Option` type
+- Piping `|>` `<|`, function composition `<<` `>>`
+- Point-free syntax (you needn’t use it, but learn it in order to understand code made by others)
+- Shadowing (you needn’t use it, but learn it in order to understand code made by others)
+
+Resist the temptation to study railway-oriented programming, monads, CEs and friends until you are familiar with the basics (been there, done that).
+
+## After mastering the basics
+
+- Pre-defined and custom-made computation expressions (CE)
+- Asynchronous workflows
+- Monadic composition (`Result`/`Option.bind`/`map`, ...)
+- Railway-oriented programming (ROP)
+- ROP-style function composition (`Result.either`/`defaultWith`, ...)
+- Laziness, lazy functions
+- Theoretical purity, pragmatic purity
+- Active patterns
+- Units of measure
+- Type providers
+- Type-driven development
+- Actor model (mailbox processor)
+- Reader monads
+- Applicatives (applicative functors)
+- Statically-resolved type parameters
+- Inline functions
+
+## Advanced topics – learn them when you need them
+
+Do not waste your initial enthusiasm for F# by studying rarely used advanced features (you will see most of these features in my code on GitHub, but that in itself does not mean such code is idiomatic):
+
+1. Algebra of ADTs (cardinality, isomorphism)
+2. Free monads (probably the hardest stuff in functional programming and in programming in general)
+3. State monads
+4. IO monads
+5. Features from the FSharpPlus library (simulation of Haskell features)
+
+And do not waste your energy on studying the definitions of “monad”, “monad transformer”, “functor”, “endofunctor”, “monoid”, “applicative functor”, “category theory”, ... . Your code will be functional even if you have not got a clue what they mean.
+
