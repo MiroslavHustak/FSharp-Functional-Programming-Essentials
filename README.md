@@ -7,8 +7,8 @@ A pragmatic learning roadmap for functional programming in F#.
 Remember — functional programming is not so much about language features such as monads, applicatives or ROP (which are often just syntactic sugar) as it is about:
 
 1. Immutability
-2. Dependencies flowing in a single direction (enforced in F#)
-3. Separating pure and impure code (not enforced in F#; discipline is needed)
+2. Dependencies flowing in a single direction (enforced by the F# compiler)
+3. Separating pure and impure code (not enforced by the F# compiler; discipline is needed)
 4. Returning values of the same type from all branches
 5. No nulls
 6. Using ADTs for error handling
