@@ -28,7 +28,7 @@ So happy learning! 😊
 
 - Allow yourself to write imperfect and unnecessarily long code while learning. Don't worry — in time, things will get better. The ability to write concise, elegant, and idiomatic F# code will come with experience.
 
-- Use pattern matching and completely avoid using if-else strućtures (I do mean it - been there, done that). Terrible 10-level pyramids of doom? Yes, you are on the right path to F# idiomatic code - later you will see (and will be flabbergasted) how to deal with them neatly. 
+- Use pattern matching and completely avoid using `if-else` strućtures (I do mean it - been there, done that). Terrible 10-level pyramids of doom? Yes, you are on the right path to F# idiomatic code - later you will see (and will be flabbergasted) how to deal with them neatly. 
 
 These are temporary learning strategies, not recommendations for writing production code. Resist the temptation to apply your familiar OOP patterns or features to F#. Give yourself time to develop a functional way of thinking.
 
