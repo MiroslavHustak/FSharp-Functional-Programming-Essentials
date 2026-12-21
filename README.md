@@ -7,8 +7,8 @@ A pragmatic learning roadmap for functional programming in F#.
 Remember — functional programming is not so much about language features such as monads, applicatives or ROP (which are often just syntactic sugar) as it is about:
 
 1. Immutability
-2. Dependencies flowing in a single direction (it is called “single-direction dependency” in F# and it is enforced in this language)
-3. Separating pure and impure code
+2. Dependencies flowing in a single direction (enforced in F#)
+3. Separating pure and impure code (not enforced in F#; discipline is needed)
 4. Returning values of the same type from all branches
 5. No nulls
 6. Using ADTs for error handling
@@ -48,10 +48,11 @@ These are temporary learning strategies, not recommendations for writing product
 - Product types, sum types (ADTs) → records, discriminated unions, SCDUs
 - Pattern matching
 - Immutable collections (`Map`, `Set`, `List`, `Seq`) and collection functions (`map`, `iter`, `fold`, `scan`, `collect`, `filter`, `reduce`, `zip`, `unzip`, ...)
+- Laziness (basics)
 
 ## F# basics – continued
 
-- Purity versus impurity
+- Purity versus impurity, theoretical purity, pragmatic purity  
 - Higher-order functions
 - Partial application, currying
 - Partially-applied / parameterless / recursive functions
@@ -64,18 +65,24 @@ Resist the temptation to study railway-oriented programming, monads, CEs and fri
 
 ## After mastering the basics
 
+Block 1
 - Pre-defined and custom-made computation expressions (CE)
-- Asynchronous workflows
-- Monadic composition (`Result`/`Option.bind`/`map`, ...)
 - Railway-oriented programming (ROP)
+- Monadic composition (`Result`/`Option.bind`/`map`, ...)
 - ROP-style function composition (`Result.either`/`defaultWith`, ...)
-- Laziness, lazy functions
-- Theoretical purity, pragmatic purity
-- Active patterns
-- Units of measure
-- Type providers
+
+Block 2
+- Asynchronous workflows
+
+Block 3
 - Type-driven development
+- Active patterns
 - Actor model (mailbox processor)
+- Type providers
+
+Block 4
+- Laziness, lazy functions
+- Units of measure
 - Reader monads
 - Applicatives (applicative functors)
 - Statically-resolved type parameters
@@ -89,7 +96,8 @@ Do not waste your initial enthusiasm for F# by studying rarely used advanced fea
 2. Free monads (probably the hardest stuff in functional programming and in programming in general)
 3. State monads
 4. IO monads
-5. Features from the FSharpPlus library (simulation of Haskell features)
+5. Code quotations
+6. Features from the FSharpPlus library (simulation of Haskell features)
 
 And do not waste your energy on studying the definitions of “monad”, “monad transformer”, “functor”, “endofunctor”, “monoid”, “applicative functor”, “category theory”, ... . Your code will be perfectly functional even if you have not got a clue what they mean.
 
