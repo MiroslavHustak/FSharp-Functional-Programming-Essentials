@@ -87,5 +87,5 @@ Do not waste your initial enthusiasm for F# by studying rarely used advanced fea
 4. IO monads
 5. Features from the FSharpPlus library (simulation of Haskell features)
 
-And do not waste your energy on studying the definitions of “monad”, “monad transformer”, “functor”, “endofunctor”, “monoid”, “applicative functor”, “category theory”, ... . Your code will be functional even if you have not got a clue what they mean.
+And do not waste your energy on studying the definitions of “monad”, “monad transformer”, “functor”, “endofunctor”, “monoid”, “applicative functor”, “category theory”, ... . Your code will be perfectly functional even if you have not got a clue what they mean.
 
