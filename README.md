@@ -9,12 +9,13 @@ Remember — functional programming is not so much about language features such 
 1. Immutability
 2. Dependencies flowing in a single direction (enforced by the F# compiler)
 3. Separating pure and impure code (not enforced by the F# compiler; discipline is needed)
-4. Returning values of the same type from all branches
-5. No nulls
-6. Using ADTs for error handling
-7. Functions everywhere
-8. Higher-order functions and partial application
-9. Pattern matching
+4. Separating data and operations on data
+5. Returning values of the same type from all branches
+6. No nulls
+7. Using ADTs for error handling
+8. Functions everywhere
+9. Higher-order functions and partial application
+10. Pattern matching
 
 So happy learning! 😊
 
