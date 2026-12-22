@@ -88,6 +88,8 @@ Block 4
 - Statically-resolved type parameters
 - Inline functions
 
+To keep things simple, at least at the beginning of your journey to mastering F#, I recommend following the rules in Chapter 4 of these guidelines https://github.com/MiroslavHustak/FSharp-Coding-Guidelines#4-code-structure--patterns.
+
 ## Advanced topics – learn them when you need them
 
 Do not waste your initial enthusiasm for F# by studying rarely used advanced features (you will see most of these features in my code on GitHub, but that in itself does not mean such code is idiomatic):
