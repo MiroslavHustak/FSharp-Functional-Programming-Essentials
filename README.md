@@ -16,6 +16,7 @@ Remember — functional programming is not so much about language features such 
 8. Functions everywhere
 9. Higher-order functions and partial application
 10. Pattern matching
+11. Fun (https://www.youtube.com/watch?v=ADqLBc1vFwI)
 
 So happy learning! 😊
 
