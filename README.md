@@ -65,7 +65,7 @@ These are temporary learning strategies, not recommendations for writing product
 - Point-free syntax (you needn’t use it, but learn it in order to understand code made by others)
 - Shadowing (you needn’t use it, but learn it in order to understand code made by others)
 
-Resist the temptation to study railway-oriented programming, monads, CEs and friends until you are familiar with the basics (been there, done that).
+Resist the temptation to study railway-oriented programming, monads, CEs and friends until you are familiar with the basics (been there, done that, hit a wall).
 
 ## After mastering the basics
 
