@@ -34,7 +34,9 @@ So put on some [functional inspirational music](https://youtu.be/3_Y9_VOmQvs) an
 
 - Resist the temptation to use `for` and `while` loops. Use collection functions for iteration instead, and you will gradually develop a feel for functional programming.
 
-- Resist the temptation to apply your familiar OOP patterns or features to F#. Give yourself time to develop a functional way of thinking.
+- Resist the temptation to apply your familiar OOP patterns or features to F#.
+
+- Give yourself time to develop a functional way of thinking.
 
 These are temporary learning strategies, not recommendations for writing production code. 
 
