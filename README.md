@@ -30,7 +30,7 @@ So put on some [functional inspirational music](https://youtu.be/3_Y9_VOmQvs) an
 
 - Allow yourself to write imperfect and unnecessarily long code while learning. Don't worry — in time, things will get better. The ability to write concise, elegant, and idiomatic F# code will come with experience.
 
-- Use pattern matching and avoid `if`–`else` constructs altogether (yes, I really do mean it). Staring at a ten-level pyramid of doom? Good! You’re on the right path towards idiomatic F# code. Later, you will discover how neatly you can deal with it — and you’ll be flabbergasted.
+- Use pattern matching and avoid `if`–`then`–`else` constructs altogether (yes, I really do mean it). Staring at a ten-level pyramid of doom? Good! You’re on the right path towards idiomatic F# code. Later, you will discover how neatly you can deal with it — and you’ll be flabbergasted.
 
 - Resist the temptation to use `for` and `while` loops. Use collection functions for iteration instead, and you will gradually develop a feel for functional programming.
 
