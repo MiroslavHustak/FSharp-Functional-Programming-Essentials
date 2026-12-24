@@ -22,7 +22,7 @@ So put on some [functional inspirational music](https://youtu.be/3_Y9_VOmQvs) an
 
 ### A few practical tips for beginners
 
-- Start with a single source file and a single module rather than splitting your code into multiple files and modules. Don't worry — the time will come when you naturally and intuitively start dividing your code into logical parts.
+- Start with a single source file and a single module rather than splitting your code into multiple files and modules. Don't worry — the time will come when you naturally and intuitively start dividing your code idiomatically.
 
 - Allow yourself a little copy-and-paste programming, and don't try to optimise your code prematurely. Two almost identical blocks of code? Let them be until you have mastered the essentials. In time, you will discover how to organise your code idiomatically in F# — very likely in a way quite different from what you are used to in OOP languages.
 
