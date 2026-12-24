@@ -18,7 +18,7 @@ Remember — functional programming is not so much about language features such 
 10. Pattern matching
 11. Fun (https://www.youtube.com/watch?v=ADqLBc1vFwI)
 
-So happy learning! 😊
+So put on some [functional inspirational music](https://youtu.be/3_Y9_VOmQvs) and happy learning! 😊
 
 ### A few practical tips for beginners
 
