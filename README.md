@@ -4,7 +4,7 @@ A pragmatic learning roadmap for functional programming in F#.
 
 ## What functional programming is really about
 
-Remember — functional programming is not so much about language features such as monads, applicatives or ROP (which are often just syntactic sugar) as it is about:
+Remember, functional programming is not so much about language features such as monads, applicatives or ROP (which are often just syntactic sugar) as it is about:
 
 1. Immutability
 2. Dependencies flowing in a single direction (enforced by the F# compiler)
@@ -30,7 +30,7 @@ So put on some [functional inspirational music](https://youtu.be/3_Y9_VOmQvs) an
 
 - Allow yourself to write imperfect and unnecessarily long code while learning. Don't worry — in time, things will get better. The ability to write concise, elegant, and idiomatic F# code will come with experience.
 
-- Use pattern matching and avoid `if`–`then`–`else` constructs altogether (yes, I really do mean it). Staring at a ten-level pyramid of doom? Good! You’re on the right path towards idiomatic F# code. Later, you will discover how neatly you can deal with it — and you’ll be flabbergasted.
+- Use pattern matching and avoid `if ... then ... else` constructs altogether (yes, I really do mean it). Staring at a ten-level pyramid of doom? Good! You’re on the right path towards idiomatic F# code. Later, you will discover how neatly you can deal with it — and you’ll be flabbergasted.
 
 - Resist the temptation to use `for` and `while` loops. Use collection functions for iteration instead, and you will gradually develop a feel for functional programming.
 
@@ -105,7 +105,7 @@ Do not waste your initial enthusiasm for F# by studying rarely used advanced fea
 5. Code quotations
 6. Features from the FSharpPlus library (simulation of Haskell features)
 
-And do not waste your energy on studying the definitions of “monad”, “monad transformer”, “functor”, “endofunctor”, “monoid”, “applicative functor”, “category theory”, ... . Your code will be perfectly functional even if you have not got a clue what they mean. 
+And do not waste your energy on studying the definitions of “monad”, “monad transformer”, “functor”, “endofunctor”, “monoid”, “applicative functor”, “category theory”, ... . Your code will be perfectly functional even if you haven't got a clue what they mean. 
 
 😊 And remember, a monad is just a monoid in the category of endofunctors. 😊 
 
