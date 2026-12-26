@@ -4,7 +4,7 @@ A pragmatic learning roadmap for functional programming in F#.
 
 ## What functional programming is really about
 
-Remember, functional programming is not so much about language features such as monads, applicatives or ROP (which are often just syntactic sugar) as it is about:
+Remember, functional programming is not so much about mastering advanced abstractions and techniques such as monads, applicatives or ROP as it is about:
 
 1. Immutability
 2. Dependencies flowing in a single direction (enforced by the F# compiler)
